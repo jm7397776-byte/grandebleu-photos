@@ -1,38 +1,6 @@
 {
   "recent_posts": [
     {
-      "week": "2026-W41",
-      "lang": "ko",
-      "angle": "family_friendly",
-      "first_sentence": "맑은 하늘이 이어지는 청명한 시즌, 제주 액티비티를 찾다가 대포항 요트 그랑블루를 선택하는 가족 단위 고객이 많습니다. 어린이부터 어르신까지 모두가 편안하게 즐길 수 있도록 그랑블루요트는 안정적인 쌍동선으로 운항됩니다. 2011년부터 10만 명이 넘는 손님과 함께하며 쌓은 노하우 덕분에, 가족 여행객들에게 제주 주말 여행의 특별한 추억을 선사하고 있습니다.",
-      "hash": "2419cc80623e",
-      "added": "2026-10-06T21:41:26"
-    },
-    {
-      "week": "2026-W41",
-      "lang": "en",
-      "angle": "family_friendly",
-      "first_sentence": "The clearest skies of the season have arrived, offering ideal conditions for a Jeju private cruise. Grande Bleu Yacht, a certified catamaran operator in Jeju since 2011, invites guests to experience a",
-      "hash": "6d204bf33321",
-      "added": "2026-10-06T21:41:34"
-    },
-    {
-      "week": "2026-W41",
-      "lang": "zh-CN",
-      "angle": "family_friendly",
-      "first_sentence": "天空最清澈的季节，全家一起出游，在济州岛海上享受别样时光。Grande Bleu Yacht 作为一家自2011年起在济州岛运营的认证双体船，已接待超过10万名游客，为家庭出行提供了安全舒适的济州岛海上游体验。",
-      "hash": "0fc47d0cd8f5",
-      "added": "2026-10-06T21:41:58"
-    },
-    {
-      "week": "2026-W41",
-      "lang": "ja",
-      "angle": "family_friendly",
-      "first_sentence": "最も澄んだ空の季節、済州島ヨットクルーズで、忘れられない海の旅に出かけませんか？済州島安全ヨットなら、Grande Bleu Yachtがおすすめです。西帰浦 (ソギポ) の大浦港 (Daepo港) から出航する60分のサンセットクルーズは、お子様からご年配の方まで、ご家族全員で楽しめる特別な時間です。",
-      "hash": "6cab37664226",
-      "added": "2026-10-06T21:42:53"
-    },
-    {
       "week": "2026-W42",
       "lang": "ko",
       "angle": "price_value",
@@ -255,6 +223,38 @@
       "first_sentence": "済州島（チェジュド）の水平線がオレンジ色に染まり、一年で最も日没が遅い週末がやってきました。西帰浦（ソギポ）大浦港（Daepo港）から出航するGrande Bleu Yachtは、このゴールデンアワーの魔法を全身で浴びる60分間のサンセットクルーズを提供しています。",
       "hash": "d96540fc6b0c",
       "added": "2026-11-23T06:28:14"
+    },
+    {
+      "week": "2026-W49",
+      "lang": "ko",
+      "angle": "weather_seasonal",
+      "first_sentence": "제주 안전 투어를 찾는다면, 맑고 청명한 하늘이 펼쳐지는 시즌에 서귀포 대포항에서 출발하는 그랑블루요트가 완벽한 선택입니다. 2011년부터 10만 명 이상의 손님과 함께하며 안전하게 운영되고 있는 브랜드 인증 카타마란으로, 60분간의 제주 60분 크루즈 동안 잊지 못할 추억을 선사합니다.",
+      "hash": "bdef79ff874b",
+      "added": "2026-11-30T07:26:02"
+    },
+    {
+      "week": "2026-W49",
+      "lang": "en",
+      "angle": "weather_seasonal",
+      "first_sentence": "The clearest skies of the season are gracing Jeju, offering unparalleled visibility for a breathtaking **jeju private cruise**. Grande Bleu Yacht, a certified catamaran operator sailing from Daepo Por",
+      "hash": "90f554f485b9",
+      "added": "2026-11-30T07:26:09"
+    },
+    {
+      "week": "2026-W49",
+      "lang": "zh-CN",
+      "angle": "weather_seasonal",
+      "first_sentence": "当季天空最清澈，正是探索济州岛海上魅力的绝佳时节。从西归浦大浦港出发，Grande Bleu Yacht的双体帆船将带您开启一段难忘的60分钟旅程。",
+      "hash": "dee8b648970d",
+      "added": "2026-11-30T07:26:18"
+    },
+    {
+      "week": "2026-W49",
+      "lang": "ja",
+      "angle": "weather_seasonal",
+      "first_sentence": "最も澄んだ空の季節、済州島 (チェジュド) で特別なセーリング体験を。Grande Bleu Yachtの済州島60分クルーズは、西帰浦 (ソギポ) 大浦港 (Daepo港) から出発し、澄み切った秋の空の下、感動的なサンセットクルーズをお届けします。2011年の運航開始以来、10万人以上のお客様をお迎えしており、ブランド認定カタマランによる安全な航海をお約束いたします。",
+      "hash": "12698a4f2dd4",
+      "added": "2026-11-30T07:26:23"
     }
   ]
 }

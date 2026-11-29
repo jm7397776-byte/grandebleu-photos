@@ -1,54 +1,54 @@
 {
-  "week": "2026-W48",
-  "generated_at": "2026-11-23T06:28:18",
+  "week": "2026-W49",
+  "generated_at": "2026-11-30T07:26:37",
   "klook_url": "https://www.klook.com/en-US/activity/170600-jeju-grandebleu-sunset-yacht-experience/?utm_source=google_posts&utm_medium=cta&utm_campaign=jeju_yacht",
   "languages": {
     "ko": {
       "label": "한국어",
-      "photo": "yacht_101_sunset.jpg",
-      "seo_keywords": "제주 어린이 동반, 제주 커플여행, 서귀포 액티비티, 제주 가족여행",
-      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_ko.txt",
-      "body_length": 868,
+      "photo": "yacht_195_aerial.jpg",
+      "seo_keywords": "제주 안전 투어, 대포항 요트, 제주 60분 크루즈, 제주 데이트 코스",
+      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_ko.txt",
+      "body_length": 710,
       "v2": {
-        "photo": "yacht_90_sunset.jpg",
-        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_ko_v2.txt",
-        "body_length": 604
+        "photo": "ai_yacht_0140.jpg",
+        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_ko_v2.txt",
+        "body_length": 816
       }
     },
     "en": {
       "label": "English",
-      "photo": "influencer_0001.jpg",
-      "seo_keywords": "jeju instagram spot, jeju safe tour, jeju wine cruise, jeju anniversary cruise",
-      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_en.txt",
-      "body_length": 1389,
+      "photo": "yacht_97_sunset.jpg",
+      "seo_keywords": "jeju private cruise, jeju catamaran, jeju kid friendly, daepo port yacht",
+      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_en.txt",
+      "body_length": 1153,
       "v2": {
-        "photo": "ai_yacht_0024.jpg",
-        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_en_v2.txt",
-        "body_length": 1242
+        "photo": "ai_yacht_0158.jpg",
+        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_en_v2.txt",
+        "body_length": 1247
       }
     },
     "zh-CN": {
       "label": "中文简体",
-      "photo": "yacht_89_sunset.jpg",
-      "seo_keywords": "济州岛日落, 济州岛网红打卡, 济州岛私人游艇, 济州岛日落时间",
-      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_zh-CN.txt",
-      "body_length": 667,
+      "photo": "ai_yacht_0200.jpg",
+      "seo_keywords": "大浦港游艇, 济州岛约会, 韩国航海体验, 济州岛私人游艇",
+      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_zh-CN.txt",
+      "body_length": 514,
       "v2": {
-        "photo": "ai_yacht_0032.jpg",
-        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_zh-CN_v2.txt",
-        "body_length": 444
+        "photo": "yacht_188_aerial.jpg",
+        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_zh-CN_v2.txt",
+        "body_length": 654
       }
     },
     "ja": {
       "label": "日本語",
-      "photo": "yacht_16_sunset_official.jpg",
-      "seo_keywords": "済州島漢拏山, 済州島プロポーズ, 韓国カタマラン, 済州島ヨット",
-      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_ja.txt",
-      "body_length": 854,
+      "photo": "ai_yacht_0237.jpg",
+      "seo_keywords": "済州島ワインクルーズ, 済州島安全ヨット, 済州島60分クルーズ, 済州島ベジタリアン",
+      "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_ja.txt",
+      "body_length": 973,
       "v2": {
-        "photo": "ai_yacht_0029.jpg",
-        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W48_ja_v2.txt",
-        "body_length": 924
+        "photo": "ai_yacht_0234.jpg",
+        "body_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/google_posts/2026-W49_ja_v2.txt",
+        "body_length": 818
       }
     }
   },
