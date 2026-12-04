@@ -208,7 +208,7 @@ def render_daangn(topic: dict, photos: list[dict]) -> dict:
         "make_action": "queue_or_notify_for_business_profile_post",
         "title": topic["title"],
         "body": body,
-        "hashtags": hashtags("제주요트", "서귀포", "대포항", "제주도요트투어", topic["key"]),
+        "hashtags": hashtags("제주요트", "서귀포", "제주도요트투어", topic["key"]),
         "image_urls": [p["url"] for p in photos],
         "images": photos,
         "cta_label": "예약 채널 확인",
