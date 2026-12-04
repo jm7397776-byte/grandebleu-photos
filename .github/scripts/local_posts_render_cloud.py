@@ -42,7 +42,7 @@ TOPICS = [
         "key": "sunset",
         "category_hint": ["sunset", "yacht", "general"],
         "title": "제주 선셋을 가장 조용하게 보는 방법",
-        "hook": "대포항에서 출발해 한 시간, 해가 낮아지는 시간을 바다 위에서 보냅니다.",
+        "hook": "제주의 남쪽 바다에서 해가 낮아지는 시간을 바다 위에서 보냅니다.",
         "proof": "쌍동선 카타마란이라 가족, 커플, 부모님 동반 여행에서도 안정감이 좋습니다.",
         "local_angle": "서귀포에서 저녁 일정 전후로 넣기 좋은 짧은 코스입니다.",
     },
@@ -50,8 +50,8 @@ TOPICS = [
         "key": "family",
         "category_hint": ["people", "facility", "yacht"],
         "title": "부모님과 아이가 함께 타기 좋은 제주 요트",
-        "hook": "멀리 이동하지 않아도 대포항에서 바로 제주의 남쪽 바다를 만날 수 있습니다.",
-        "proof": "선장과 기관장이 함께 운항하고, 550호와 620호 두 척으로 총 91명까지 운영합니다.",
+        "hook": "서귀포에서 가까운 바다에서 제주의 남쪽 풍경을 만날 수 있습니다.",
+        "proof": "선장과 기관장이 함께하며, 가족 여행에도 편안한 바다 위 시간을 준비합니다.",
         "local_angle": "가족 여행 중 짧지만 기억에 남는 코스를 찾는 분께 맞습니다.",
     },
     {
@@ -59,7 +59,7 @@ TOPICS = [
         "category_hint": ["aerial", "yacht", "general"],
         "title": "월평 주상절리와 코끼리바위를 바다에서",
         "hook": "육지 전망대와는 다른 각도로 제주의 현무암 해안을 바라봅니다.",
-        "proof": "월평 주상절리, 월평 해식동굴, 코끼리바위 일대를 따라가는 1시간 항해입니다.",
+        "proof": "월평 주상절리, 월평 해식동굴, 코끼리바위 일대를 바다 위에서 바라보는 코스입니다.",
         "local_angle": "중문과 서귀포 사이 여행 동선에 자연스럽게 넣기 좋습니다.",
     },
     {
@@ -82,7 +82,7 @@ TOPICS = [
         "key": "premium",
         "category_hint": ["interior", "facility", "yacht"],
         "title": "호텔 여행에 어울리는 프리미엄 요트 코스",
-        "hook": "신라, 파르나스 등 프리미엄 여행 동선과 함께 잡기 좋은 대포항 요트입니다.",
+        "hook": "신라, 파르나스 등 프리미엄 여행 동선과 함께 잡기 좋은 제주 요트입니다.",
         "proof": "브랜드 인증 카타마란과 실내 라운지, 갑판 풍경이 함께 있는 코스입니다.",
         "local_angle": "기념일, 데이트, 접대성 여행에도 과하지 않게 어울립니다.",
     },
@@ -90,7 +90,7 @@ TOPICS = [
         "key": "price",
         "category_hint": ["yacht", "general", "facility"],
         "title": "제주 요트투어 예약 전 확인할 점",
-        "hook": "주간 럭셔리 투어와 선셋 투어의 출항 시간을 확인해 주세요.",
+        "hook": "주간 럭셔리 투어와 선셋 투어의 일정을 확인해 주세요.",
         "proof": "예약 채널에서 이용 날짜와 인원에 맞는 예약 조건을 확인할 수 있습니다.",
         "local_angle": "네이버, Klook, KKday, Ctrip/Trip.com 등 예약 채널별 조건을 비교하면 좋습니다.",
     },
@@ -133,10 +133,10 @@ def photo_alt(photo: dict, topic: dict) -> str:
         "fishing": "그랑블루요트 낚시 체험",
         "facility": "그랑블루요트 시설",
         "interior": "그랑블루요트 실내 라운지",
-        "aerial": "대포항 그랑블루요트 항공 사진",
+        "aerial": "그랑블루요트 항공 사진",
         "people": "그랑블루요트 탑승객 풍경",
         "dolphin": "제주 바다 돌고래 풍경",
-    }.get(category, "제주 대포항 그랑블루요트")
+    }.get(category, "제주 그랑블루요트")
     return f"{label} - {topic['title']}"
 
 
@@ -198,7 +198,6 @@ def render_daangn(topic: dict, photos: list[dict]) -> dict:
         topic["proof"],
         topic["local_angle"],
         "",
-        "운항: 대포항 출발 1시간",
         "포함: 생맥주, 와인, 감귤주스, 물, 간식, 컵라면",
         "예약: 네이버, Klook, KKday, Ctrip/Trip.com 등에서 확인 가능",
         f"문의: {PHONE}",
@@ -226,7 +225,7 @@ def render_kakao(topic: dict, photos: list[dict]) -> dict:
         topic["hook"],
         topic["proof"],
         "",
-        "대포항 출발 1시간 카타마란 요트투어",
+        "제주의 바다를 닮은 카타마란 요트투어",
         "선셋, 가족 여행, 기념일 일정에 어울리는 바다 위의 짧은 여백.",
         "",
         f"문의 {PHONE}",
