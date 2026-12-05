@@ -46,33 +46,6 @@ jobs:
             echo "No local post change"
           fi
 
-      - name: Refresh and verify Make.com feed CDN
-        run: |
-          # Wait for GitHub main to expose the pushed package before purging jsDelivr.
-          # Purging sooner can re-cache the previous commit under the branch URL.
-          expected_sha="$(sha256sum local_posts/today.json | awk '{print $1}')"
-          raw_url="https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/local_posts/today.json"
-          cdn_url="https://cdn.jsdelivr.net/gh/jm7397776-byte/grandebleu-photos@main/local_posts/today.json"
-          raw_sha="unavailable"
-          for attempt in {1..15}; do
-            if curl -fsS --retry 2 "$raw_url" -o /tmp/local_posts_raw.json; then
-              raw_sha="$(sha256sum /tmp/local_posts_raw.json | awk '{print $1}')"
-              [ "$raw_sha" = "$expected_sha" ] && break
-            fi
-            sleep 4
-          done
-          test "$raw_sha" = "$expected_sha"
-          curl -fsS "https://purge.jsdelivr.net/gh/jm7397776-byte/grandebleu-photos@main/local_posts/today.json"
-          cdn_sha="unavailable"
-          for attempt in {1..15}; do
-            if curl -fsS --retry 2 "$cdn_url" -o /tmp/local_posts_cdn.json; then
-              cdn_sha="$(sha256sum /tmp/local_posts_cdn.json | awk '{print $1}')"
-              [ "$cdn_sha" = "$expected_sha" ] && break
-            fi
-            sleep 4
-          done
-          test "$cdn_sha" = "$expected_sha"
-
       - name: Notify local post package ready
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
