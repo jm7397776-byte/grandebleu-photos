@@ -263,9 +263,9 @@ def main():
             "kakao_channel": render_kakao(topic, photos),
         },
         "make": {
-            # GitHub Raw can serve a stale main-branch response for up to five
-            # minutes. This endpoint is purged by the workflow after each render.
-            "source_url": "https://cdn.jsdelivr.net/gh/jm7397776-byte/grandebleu-photos@main/local_posts/today.json",
+            # Make.com reads this GitHub Raw endpoint directly. It is the
+            # configured source of truth for the daily package.
+            "source_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/local_posts/today.json",
             "suggested_schedule_kst": "10:30",
             "routing": [
                 "HTTP GET today.json",
