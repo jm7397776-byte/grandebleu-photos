@@ -1,38 +1,6 @@
 {
   "recent_posts": [
     {
-      "week": "2026-W42",
-      "lang": "ko",
-      "angle": "price_value",
-      "first_sentence": "황금빛 매직 아워가 물드는 제주 서귀포 바다, 잊지 못할 제주 노을을 배경으로 특별한 경험을 선사합니다. 그랑블루요트의 60분 선셋 크루즈는 단순한 투어가 아닌, 감동적인 추억을 만드는 기회입니다.",
-      "hash": "d44168f93296",
-      "added": "2026-10-12T04:52:42"
-    },
-    {
-      "week": "2026-W42",
-      "lang": "en",
-      "angle": "price_value",
-      "first_sentence": "Golden hour magic awaits on a jeju private cruise with Grande Bleu Yacht. Experience the unparalleled value of a 60-minute sunset course from Daepo Port, Seogwipo, where every detail is designed for a",
-      "hash": "3e178938f546",
-      "added": "2026-10-12T04:52:53"
-    },
-    {
-      "week": "2026-W42",
-      "lang": "zh-CN",
-      "angle": "price_value",
-      "first_sentence": "黄金时段的魔法，尽在济州岛双体帆船的日落航程中绽放。乘坐Grande Bleu Yacht，您将在西归浦大浦港体验一场超越期待的海上之旅，以无与伦比的性价比，感受济州岛日落的浪漫与奢华。",
-      "hash": "852025e27874",
-      "added": "2026-10-12T04:54:13"
-    },
-    {
-      "week": "2026-W42",
-      "lang": "ja",
-      "angle": "price_value",
-      "first_sentence": "ゴールデンアワーの魔法に包まれる済州島（チェジュド）の海へ。西帰浦（ソギポ）大浦港（Daepo港）から出航するGrande Bleu Yachtでは、60分間のサンセットクルーズで忘れられないひとときをお届けします。",
-      "hash": "250117bcc36a",
-      "added": "2026-10-12T04:54:21"
-    },
-    {
       "week": "2026-W43",
       "lang": "ko",
       "angle": "photo_spot",
@@ -255,6 +223,38 @@
       "first_sentence": "最も澄んだ空の季節、済州島 (チェジュド) で特別なセーリング体験を。Grande Bleu Yachtの済州島60分クルーズは、西帰浦 (ソギポ) 大浦港 (Daepo港) から出発し、澄み切った秋の空の下、感動的なサンセットクルーズをお届けします。2011年の運航開始以来、10万人以上のお客様をお迎えしており、ブランド認定カタマランによる安全な航海をお約束いたします。",
       "hash": "12698a4f2dd4",
       "added": "2026-11-30T07:26:23"
+    },
+    {
+      "week": "2026-W50",
+      "lang": "ko",
+      "angle": "food_unlimited",
+      "first_sentence": "제주 서귀포 대포항에서 출발하는 제주 라면 크루즈, 직접 승선해 항해를 즐겨봤습니다. 바다 위에서 맞이하는 황금빛 매직 아워는 여행의 기억을 선명하게 남겨주는 순간입니다.",
+      "hash": "25faa177eab6",
+      "added": "2026-12-07T07:35:46"
+    },
+    {
+      "week": "2026-W50",
+      "lang": "en",
+      "angle": "food_unlimited",
+      "first_sentence": "Experience the golden hour magic on the **jeju ocean tour** with Grande Bleu Yacht. This certified catamaran operator sails from Daepo Port in Seogwipo, Jeju, offering a truly enchanting **jeju sunset",
+      "hash": "d73a3902b386",
+      "added": "2026-12-07T07:35:51"
+    },
+    {
+      "week": "2026-W50",
+      "lang": "zh-CN",
+      "angle": "food_unlimited",
+      "first_sentence": "黄金时段魔法在西归浦大浦港的海面上准时上演，夕阳将整片海域染成温暖的金橘色。登上Grande Bleu Yacht的双体帆船，开启这场60分钟的海上之旅，远处的汉拿山轮廓清晰可见，为整个航程提供了壮丽的背景。",
+      "hash": "94cf10aa327c",
+      "added": "2026-12-07T07:35:57"
+    },
+    {
+      "week": "2026-W50",
+      "lang": "ja",
+      "angle": "food_unlimited",
+      "first_sentence": "済州島夜景が最も美しく輝く季節、西帰浦（ソギポ）の大浦港（Daepo港）から出航する感動の60分間を体験してきました。Grande Bleu Yachtは2011年から航海を続けているブランド認定のカタマランで、累計10万人以上が乗船した実績があります。揺れの少ない大型船体なので、冬の澄んだ空気の中でも快適にセーリングを楽しめます。",
+      "hash": "947bd7daf843",
+      "added": "2026-12-07T07:36:07"
     }
   ]
 }
