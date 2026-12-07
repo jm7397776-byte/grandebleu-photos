@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:47:42",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:34:37",
   "publish": true,
-  "topic_key": "sunset",
-  "topic_title": "제주 선셋을 가장 조용하게 보는 방법",
+  "topic_key": "family",
+  "topic_title": "부모님과 아이가 함께 타기 좋은 제주 요트",
   "channels": {
     "daangn": {
       "platform": "daangn",
       "api_direct_supported": false,
       "make_action": "queue_or_notify_for_business_profile_post",
-      "title": "제주 선셋을 가장 조용하게 보는 방법",
-      "body": "제주의 남쪽 바다에서 해가 낮아지는 시간을 바다 위에서 보냅니다.\n\n쌍동선 카타마란이라 가족, 커플, 부모님 동반 여행에서도 안정감이 좋습니다.\n서귀포에서 저녁 일정 전후로 넣기 좋은 짧은 코스입니다.\n\n포함: 생맥주, 와인, 감귤주스, 물, 간식, 컵라면\n예약: 네이버, Klook, KKday, Ctrip/Trip.com 등에서 확인 가능\n문의: 064-739-7776",
+      "title": "부모님과 아이가 함께 타기 좋은 제주 요트",
+      "body": "서귀포에서 가까운 바다에서 제주의 남쪽 풍경을 만날 수 있습니다.\n\n선장과 기관장이 함께하며, 가족 여행에도 편안한 바다 위 시간을 준비합니다.\n가족 여행 중 짧지만 기억에 남는 코스를 찾는 분께 맞습니다.\n\n포함: 생맥주, 와인, 감귤주스, 물, 간식, 컵라면\n예약: 네이버, Klook, KKday, Ctrip/Trip.com 등에서 확인 가능\n문의: 064-739-7776",
       "hashtags": [
         "제주요트",
         "서귀포",
         "제주도요트투어",
-        "sunset"
+        "family"
       ],
       "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0043.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0146.jpg"
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0228.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0030.jpg"
       ],
       "images": [
         {
-          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
-          "file": "dolphin_0036.jpg",
-          "category": "dolphin",
-          "alt": "제주 바다 돌고래 풍경 - 제주 선셋을 가장 조용하게 보는 방법"
+          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
+          "file": "facility_0071.jpg",
+          "category": "facility",
+          "alt": "그랑블루요트 시설 - 부모님과 아이가 함께 타기 좋은 제주 요트"
         },
         {
-          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0043.jpg",
-          "file": "influencer_0043.jpg",
+          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0228.jpg",
+          "file": "influencer_0228.jpg",
           "category": "influencer",
           "content_tags": [
             "influencer",
@@ -46,11 +46,11 @@
             "세일링",
             "인생샷"
           ],
-          "alt": "제주 그랑블루요트 - 제주 선셋을 가장 조용하게 보는 방법"
+          "alt": "제주 그랑블루요트 - 부모님과 아이가 함께 타기 좋은 제주 요트"
         },
         {
-          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0146.jpg",
-          "file": "influencer_0146.jpg",
+          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0030.jpg",
+          "file": "influencer_0030.jpg",
           "category": "influencer",
           "content_tags": [
             "influencer",
@@ -65,7 +65,7 @@
             "세일링",
             "인생샷"
           ],
-          "alt": "제주 그랑블루요트 - 제주 선셋을 가장 조용하게 보는 방법"
+          "alt": "제주 그랑블루요트 - 부모님과 아이가 함께 타기 좋은 제주 요트"
         }
       ],
       "cta_label": "예약 채널 확인",
@@ -77,25 +77,25 @@
       "platform": "kakao_channel",
       "api_direct_supported": false,
       "make_action": "queue_or_notify_for_kakaotalk_channel_post",
-      "title": "제주 선셋을 가장 조용하게 보는 방법",
-      "body": "제주 선셋을 가장 조용하게 보는 방법\n\n제주의 남쪽 바다에서 해가 낮아지는 시간을 바다 위에서 보냅니다.\n쌍동선 카타마란이라 가족, 커플, 부모님 동반 여행에서도 안정감이 좋습니다.\n\n제주의 바다를 닮은 카타마란 요트투어\n선셋, 가족 여행, 기념일 일정에 어울리는 바다 위의 짧은 여백.\n\n문의 064-739-7776\nInstagram @gb.jeju",
+      "title": "부모님과 아이가 함께 타기 좋은 제주 요트",
+      "body": "부모님과 아이가 함께 타기 좋은 제주 요트\n\n서귀포에서 가까운 바다에서 제주의 남쪽 풍경을 만날 수 있습니다.\n선장과 기관장이 함께하며, 가족 여행에도 편안한 바다 위 시간을 준비합니다.\n\n제주의 바다를 닮은 카타마란 요트투어\n선셋, 가족 여행, 기념일 일정에 어울리는 바다 위의 짧은 여백.\n\n문의 064-739-7776\nInstagram @gb.jeju",
       "button_title": "예약 확인하기",
       "button_url": "https://www.klook.com/en-US/activity/170600-jeju-grandebleu-sunset-yacht-experience/?utm_source=kakao_channel&utm_medium=local_social&utm_campaign=jeju_yacht",
-      "image_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
+      "image_url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
       "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0043.jpg"
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0228.jpg"
       ],
       "images": [
         {
-          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
-          "file": "dolphin_0036.jpg",
-          "category": "dolphin",
-          "alt": "제주 바다 돌고래 풍경 - 제주 선셋을 가장 조용하게 보는 방법"
+          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
+          "file": "facility_0071.jpg",
+          "category": "facility",
+          "alt": "그랑블루요트 시설 - 부모님과 아이가 함께 타기 좋은 제주 요트"
         },
         {
-          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0043.jpg",
-          "file": "influencer_0043.jpg",
+          "url": "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0228.jpg",
+          "file": "influencer_0228.jpg",
           "category": "influencer",
           "content_tags": [
             "influencer",
@@ -110,7 +110,7 @@
             "세일링",
             "인생샷"
           ],
-          "alt": "제주 그랑블루요트 - 제주 선셋을 가장 조용하게 보는 방법"
+          "alt": "제주 그랑블루요트 - 부모님과 아이가 함께 타기 좋은 제주 요트"
         }
       ],
       "manual_target": "KakaoTalk Channel manager post composer",
@@ -128,8 +128,8 @@
     ]
   },
   "image_urls": [
-    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/dolphin_0036.jpg",
-    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0043.jpg",
-    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0146.jpg"
+    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0071.jpg",
+    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0228.jpg",
+    "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0030.jpg"
   ]
 }
