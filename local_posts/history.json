@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-01",
-      "generated_at": "2026-10-01T16:23:25",
-      "topic_key": "family",
-      "title": "부모님과 아이가 함께 타기 좋은 제주 요트",
-      "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/facility_0082.png",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/people_siaxxiii.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0187.jpg"
-      ]
-    },
-    {
       "date": "2026-10-02",
       "generated_at": "2026-10-02T11:05:08",
       "topic_key": "price",
@@ -1318,6 +1307,17 @@
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/food_0038.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0082.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0065.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T02:48:36",
+      "topic_key": "premium",
+      "title": "호텔 여행에 어울리는 프리미엄 요트 코스",
+      "image_urls": [
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/facility_0080.png",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0059.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0075.jpg"
       ]
     }
   ]
