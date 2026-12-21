@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-07",
-      "generated_at": "2026-10-07T16:25:28",
-      "topic_key": "sunset",
-      "title": "제주 선셋을 가장 조용하게 보는 방법",
-      "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/yacht_287_luxury.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0246.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0173.jpg"
-      ]
-    },
-    {
       "date": "2026-10-08",
       "generated_at": "2026-10-08T11:16:14",
       "topic_key": "family",
@@ -1318,6 +1307,17 @@
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/food_0191.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0201.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0069.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T08:57:08",
+      "topic_key": "premium",
+      "title": "호텔 여행에 어울리는 프리미엄 요트 코스",
+      "image_urls": [
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/facility_0080.png",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0101.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0201.jpg"
       ]
     }
   ]
