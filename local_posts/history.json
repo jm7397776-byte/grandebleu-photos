@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-12",
-      "generated_at": "2026-10-12T06:19:16",
-      "topic_key": "fishing",
-      "title": "처음 해보는 바다낚시도 편하게",
-      "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/fishing_0003.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0217.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0183.jpg"
-      ]
-    },
-    {
       "date": "2026-10-13",
       "generated_at": "2026-10-13T06:34:55",
       "topic_key": "food",
@@ -1318,6 +1307,17 @@
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/facility_0008.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0217.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0153.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T10:24:42",
+      "topic_key": "fishing",
+      "title": "처음 해보는 바다낚시도 편하게",
+      "image_urls": [
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/fishing_0004.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0062.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0083.jpg"
       ]
     }
   ]
