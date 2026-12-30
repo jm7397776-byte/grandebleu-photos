@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-13",
-      "generated_at": "2026-10-13T09:00:14",
-      "topic_key": "course",
-      "title": "월평 주상절리와 코끼리바위를 바다에서",
-      "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/ai_yacht_0136.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0224.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0191.jpg"
-      ]
-    },
-    {
       "date": "2026-10-14",
       "generated_at": "2026-10-14T07:08:15",
       "topic_key": "sunset",
@@ -1318,6 +1307,17 @@
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/yacht_421_interior_lounge.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0234.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0202.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31T08:35:31",
+      "topic_key": "course",
+      "title": "월평 주상절리와 코끼리바위를 바다에서",
+      "image_urls": [
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/facility_0105.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0122.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0233.jpg"
       ]
     }
   ]
