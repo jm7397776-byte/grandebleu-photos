@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-14",
-      "generated_at": "2026-10-14T07:08:15",
-      "topic_key": "sunset",
-      "title": "제주 선셋을 가장 조용하게 보는 방법",
-      "image_urls": [
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/sail_0211.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0005.jpg",
-        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/main/influencer_0126.jpg"
-      ]
-    },
-    {
       "date": "2026-10-15",
       "generated_at": "2026-10-15T06:09:52",
       "topic_key": "price",
@@ -1318,6 +1307,17 @@
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/facility_0105.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0122.jpg",
         "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0233.jpg"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T08:00:22",
+      "topic_key": "food",
+      "title": "맥주와 간식까지 포함된 가벼운 요트 시간",
+      "image_urls": [
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/food_0092.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0229.jpg",
+        "https://raw.githubusercontent.com/jm7397776-byte/grandebleu-photos/ba8515ff98afd6983de2813ca467ea20065b56a5/influencer_0048.jpg"
       ]
     }
   ]
